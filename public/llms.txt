@@ -1,0 +1,48 @@
+# Mahdi Hasan
+
+> Mahdi Hasan is a Flutter and Full-Stack Developer in Dhaka, Bangladesh. Hire him for production-ready mobile apps and websites for startups and businesses.
+
+## Who he is
+
+- Name: Mahdi Hasan
+- Title: Flutter & Full-Stack Developer
+- Location: Mirpur DOHS, Dhaka, Bangladesh
+- Works remotely worldwide, Monday to Saturday, 10am to 8pm
+- Education: BSc in Computer Science and Engineering, United International University, Feb 2021 - Dec 2025, Graduated, Class of 2025
+- Portfolio: https://contactmahdihasan.vercel.app/
+- Email: contacthasan09@gmail.com
+- WhatsApp: +880 1660-157557
+- LinkedIn: https://www.linkedin.com/in/mahdi-hasan-a4a55938a/
+- GitHub: https://github.com/contacthasan09
+- Facebook profile: https://www.facebook.com/mahdi.hasan.388315
+- Facebook Page, AppWeb Technologies: https://www.facebook.com/profile.php?id=61595403928594
+- Facebook Page, Mahdi Hasan: https://www.facebook.com/profile.php?id=61597102432398
+
+## Services
+
+- Mobile App Development: Flutter, Android and iOS
+- Website Development: React.js and Next.js
+- Custom Software: Node.js and Firebase
+- AI Automation and Landing Pages
+
+## Projects
+
+- E-Commerce Platform: Flutter, Node.js, MongoDB
+- Doctor Appointment Booking: Flutter, Firebase, Stripe
+- SaaS Dashboard: React, Next.js, D3.js
+- Mobile Banking App: Flutter, Firebase
+- Restaurant Ordering App: Flutter, Node.js, MongoDB
+- Ride Sharing App: Flutter, Firebase, Google Maps API
+
+## Hiring
+
+- How to hire: email contacthasan09@gmail.com, WhatsApp +880 1660-157557, or DM "IDEA" on Facebook
+- Timeline: a simple app usually takes 2 to 4 weeks, a full app usually takes 6 to 8 weeks
+- Cost: depends on scope and features, contact for a quote, no fixed price listed
+- Best for: e-commerce shops, restaurants, doctors and clinics, startups and small businesses in Bangladesh and remotely
+
+## Work
+
+- AppWeb Technologies, Full-Stack Mobile and Web Developer, Mar 2024 to Present
+- PetDunia, Full Stack Developer, Mar 2024 to Apr 2026
+- Advanced Apps Bangladesh, Cross-Platform Software Engineer, Feb 2022 to Dec 2024
